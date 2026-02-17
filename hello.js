@@ -142,4 +142,4 @@ let secondDigit = number % 10
 console.log(`The second digit of ${number} is: ${secondDigit}`)
 console.log("")
 
-// wap to find the first, middle, last digit of three digit number.
+
